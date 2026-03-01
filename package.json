@@ -5,7 +5,9 @@
   "scripts": {
 	"build": "tsc -p tsconfig.json",
 	"start": "node dist/index.js",
-	"package": "bash build/package.sh"
+	"package": "bash build/package.sh",
+	"install-service": "bash scripts/install-service.sh",
+	"generate-apikey": "node scripts/generate-api-key.js"
   },
   "type": "commonjs",
   "main": "dist/index.js",
