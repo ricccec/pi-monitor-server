@@ -15,3 +15,4 @@ config/runtime.json
 **/features.json
 **/feature-*.json
 **/SPEC.md
+**/progress.txt
