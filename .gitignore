@@ -1,0 +1,17 @@
+# Node modules
+node_modules/
+
+# Build output
+dist/
+
+# Runtime artifacts
+config/runtime.json
+
+# Logs
+*.log
+
+# Agents
+**/AGENTS.md
+**/features.json
+**/feature-*.json
+**/SPEC.md
